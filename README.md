@@ -8,7 +8,7 @@ Connects to Figma and generates design documentation automatically.
 - Project collaborators
 - Export and analytics API
 
-## Tech Stack
+## Tech stack
 
 - Next.js
 - React
@@ -18,7 +18,7 @@ Connects to Figma and generates design documentation automatically.
 - Supabase
 - jsPDF
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/figma-to-documentation.git
@@ -32,17 +32,10 @@ Other scripts:
 - `npm run build`: next build
 - `npm run lint`: next lint
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Ffigma-to-documentation&env=NEXT_PUBLIC_SUPABASE_URL NEXT_PUBLIC_SUPABASE_ANON_KEY SUPABASE_SERVICE_ROLE_KEY)
-
-Click the button to deploy your own copy on Vercel in one step. It needs a [Supabase](https://supabase.com) project; Vercel asks for these values during setup (see `.env.example`):
-
-- `NEXT_PUBLIC_SUPABASE_URL NEXT_PUBLIC_SUPABASE_ANON_KEY SUPABASE_SERVICE_ROLE_KEY`
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
